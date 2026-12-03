@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Data
+data/
+*.csv
+*.parquet
+*.zip
+
+# Model artifacts
+artifacts/
+mlruns/
+*.pkl
+*.joblib
+*.model
+
+# Testing and formatting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# System
+.DS_Store
